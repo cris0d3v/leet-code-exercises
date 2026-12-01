@@ -25,23 +25,6 @@ Each solution is my own work, written for clarity first and optimization second.
 
 The repo is organized by platform, with each problem isolated in its own directory:
 
-```text
-leet-code-exercises/
-├── LeetCode/
-│   ├── [Problem-Number-Name]/
-│   │   ├── solution.py         # Optimized algorithmic solution
-│   │   ├── query.sql           # SQL solution (where applicable)
-│   │   └── README.md           # Problem link and algorithmic breakdown
-│   └── ...
-├── Codeforces/
-│   ├── [Problem-ID-Name]/
-│   │   ├── solution.py         # Solution source code
-│   │   └── README.md           # Test cases and logic applied
-│   └── ...
-├── LICENSE                     # MIT License
-└── README.md                   # Main index
-```
-
 Each problem directory follows the same convention:
 
 | File          | Purpose                                                |
